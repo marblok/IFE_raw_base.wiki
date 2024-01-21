@@ -1,3 +1,6 @@
+**Original repo location**
+https://git.pg.edu.pl/ife/IFE_raw_base
+
 **Przygotowanie środowiska IFE_raw**
 - Pliki konfiguracyjne i model sieci
   - wybrane wytrenowane modele
